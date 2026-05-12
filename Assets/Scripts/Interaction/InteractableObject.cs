@@ -12,7 +12,7 @@ public class InteractableObject : MonoBehaviour, IInteractable
         return interactionPrompt;
     }
 
-    public void Interact(GameObject player)
+    public virtual void Interact(GameObject player)
     {
         onInteract?.Invoke(player);
 
