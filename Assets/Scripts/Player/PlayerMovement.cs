@@ -6,7 +6,7 @@ using UnityEngine.InputSystem;
 public class PlayerMovement : MonoBehaviour
 {
     [Header("Movement")]
-    [SerializeField] private float walkSpeed = 5f;
+    [SerializeField] private float walkSpeed = 10f;
     [SerializeField] private float sprintSpeed = 10f;
     [SerializeField] private float crouchSpeed = 2.5f;
     [SerializeField] private float groundDrag = 5f;
